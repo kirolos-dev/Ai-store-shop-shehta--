@@ -1,0 +1,172 @@
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Store - شحتة الزعيم</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-animations">
+        <div class="glow-orb animate-left"></div>
+        <div class="glow-orb animate-right"></div>
+    </div>
+
+    <div class="top-bar">
+        <div class="branches-ticker">
+            <span class="branch-item">📍 فرع 1: 117 شارع المنيل</span>
+            <span class="branch-item">📍 فرع 2: 85 شارع المنيل</span>
+            <span class="branch-item">📍 فرع 3: 80 شارع المهندسين جامعة الدول</span>
+        </div>
+        <div class="delivery-info">
+            <span>🛵 يوجد توصيل داخل المحافظة</span>
+            <strong id="display-owner-phone">اتصل بنا: جاري التحميل..</strong>
+        </div>
+    </div>
+
+    <div class="brand-logo-container">
+        <h1 class="main-title-3d">AI STORE</h1>
+        <div class="sub-title-3d">شحتة الزعيم</div>
+    </div>
+
+    <!-- شاشة تسجيل الدخول الفخمة -->
+    <div id="auth-section" class="auth-wrapper">
+        <h3>تسجيل الدخول الفاخر</h3>
+        <form id="login-form">
+            <div class="form-group">
+                <label>البريد الإلكتروني أو رقم الهاتف</label>
+                <input type="text" id="user-identifier" placeholder="أدخل الإيميل أو رقم الموبايل" required>
+            </div>
+            <div class="form-group">
+                <label>كلمة المرور</label>
+                <input type="password" id="user-pass" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn-premium">دخول آمن للمتجر</button>
+            <button type="button" class="btn-google" id="google-login-btn">📦 الدخول السريع عبر Google</button>
+        </form>
+    </div>
+
+    <!-- واجهة المتجر الرئيسية للعملاء -->
+    <div id="store-section" class="main-store-interface">
+        <div class="iphone-3d-bg"></div>
+
+        <div class="categories-container">
+            <button class="cat-btn active" id="btn-cat-all">كل العروض</button>
+            <button class="cat-btn" id="btn-cat-devices">الأجهزة</button>
+            <button class="cat-btn" id="btn-cat-cases">الجرابات</button>
+            <button class="cat-btn" id="btn-cat-speakers">الصبات</button>
+            <button class="cat-btn" id="btn-cat-cables">الكابلات (15 براند)</button>
+            <button class="cat-btn" id="btn-cat-chargers">الشواحن</button>
+        </div>
+
+        <!-- قائمة الـ 15 براند لضمان استقرار الكومبيلر -->
+        <div id="brands-section" class="brands-grid">
+            <div class="brand-item-btn" id="brnd-sia">SIA</div>
+            <div class="brand-item-btn" id="brnd-oraimo">ORAIMO</div>
+            <div class="brand-item-btn" id="brnd-anker">ANKER</div>
+            <div class="brand-item-btn" id="brnd-acefast">ACEFAST</div>
+            <div class="brand-item-btn" id="brnd-ugreen">UGREEN</div>
+            <div class="brand-item-btn" id="brnd-snzou">SNZOU</div>
+            <div class="brand-item-btn" id="brnd-foneng">FONENG</div>
+            <div class="brand-item-btn" id="brnd-sikenai">SIKENAI</div>
+            <div class="brand-item-btn" id="brnd-green">GREEN</div>
+            <div class="brand-item-btn" id="brnd-momo">MOMO</div>
+            <div class="brand-item-btn" id="brnd-momax">MOMAX</div>
+            <div class="brand-item-btn" id="brnd-joyroom">JOYROOM</div>
+            <div class="brand-item-btn" id="brnd-xscoot">XSCOOT</div>
+            <div class="brand-item-btn" id="brnd-belkin">BELKIN</div>
+            <div class="brand-item-btn" id="brnd-ravpower">RAVPOWER</div>
+        </div>
+
+        <div id="products-display" class="products-grid"></div>
+    </div>
+
+    <!-- استمارة الطلب المنبثقة -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <h3>استمارة تأكيد الطلب</h3>
+            <form id="order-form">
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" id="client-name" required placeholder="اكتب اسمك الثلاثي">
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف للتواصل</label>
+                    <input type="tel" id="client-phone" required placeholder="رقم الهاتف النشط">
+                </div>
+                <div class="form-group">
+                    <label>العنوان الكامل بالتفصيل</label>
+                    <input type="text" id="client-address" required placeholder="المحافظة والشارع">
+                </div>
+                <input type="hidden" id="ordered-item-details">
+                <button type="submit" class="btn-premium btn-whatsapp">تأكيد وإرسال عبر WhatsApp</button>
+                <button type="button" class="btn-premium btn-cancel" id="btn-close-modal">إلغاء</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- لوحة التحكم السرية للمدير -->
+    <div id="secret-admin" class="admin-panel">
+        <div class="admin-header">
+            <h2>⚠️ لوحة الإدارة السرية (شحتة الزعيم)</h2>
+            <button class="btn-premium btn-close-admin" id="btn-admin-close">إغلاق</button>
+        </div>
+        <div class="admin-grid">
+            <div class="admin-card">
+                <h4>تحديث رقم صاحب المحل</h4>
+                <div class="form-group">
+                    <input type="text" id="config-owner-phone">
+                    <button class="btn-premium" style="margin-top:5px;" id="btn-save-phone">حفظ الرقم</button>
+                </div>
+                <h4>إضافة شغل جديد للسيستم</h4>
+                <div class="form-group">
+                    <label>القسم الرئيسي</label>
+                    <select id="prod-cat">
+                        <option value="devices">الأجهزة</option>
+                        <option value="cases">الجرابات</option>
+                        <option value="speakers">الصبات</option>
+                        <option value="cables">الكابلات</option>
+                        <option value="chargers">الشواحن</option>
+                    </select>
+                </div>
+                <div class="form-group" id="admin-brand-group" style="display:none;">
+                    <label>اختر البراند (خاص بالكابلات)</label>
+                    <select id="prod-brand">
+                        <option value="sia">SIA</option>
+                        <option value="oraimo">ORAIMO</option>
+                        <option value="anker">ANKER</option>
+                        <option value="acefast">ACEFAST</option>
+                        <option value="ugreen">UGREEN</option>
+                        <option value="snzou">SNZOU</option>
+                        <option value="foneng">FONENG</option>
+                        <option value="sikenai">SIKENAI</option>
+                        <option value="green">GREEN</option>
+                        <option value="momo">MOMO</option>
+                        <option value="momax">MOMAX</option>
+                        <option value="joyroom">JOYROOM</option>
+                        <option value="xscoot">XSCOOT</option>
+                        <option value="belkin">BELKIN</option>
+                        <option value="ravpower">RAVPOWER</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>اسم المنتج</label><input type="text" id="prod-name"></div>
+                <div class="form-group"><label>رابط الصورة</label><input type="text" id="prod-img"></div>
+                <div class="form-group"><label>وصف المنتج</label><input type="text" id="prod-desc"></div>
+                <div class="form-group"><label>السعر الأصلي</label><input type="number" id="prod-price"></div>
+                <div class="form-group"><label>قيمة الخصم</label><input type="number" id="prod-discount" value="0"></div>
+                <button class="btn-premium" id="btn-add-product">تنزيل الشغل فوراً</button>
+            </div>
+            <div class="admin-card">
+                <div class="admin-orders-title">
+                    <h4>📦 خانة الطلبات المستلمة وتفاصيل العملاء</h4>
+                    <span id="order-count-badge">0 طلبات</span>
+                </div>
+                <div id="orders-log-list" class="orders-log-scroll"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
